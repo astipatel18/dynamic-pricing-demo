@@ -2,6 +2,103 @@
 
 :root {
   --background: #ffffff;
+  --foreground: #111827; /* gray-900 */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #030712; /* gray-950 */
+    --foreground: #f9fafb; /* gray-50 */
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Custom classes for our demo */
+.btn-primary {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition-all;
+}
+
+.card {
+  @apply bg-white border border-gray-200 rounded-xl shadow-sm overflow-hidden;
+}
+
+
+
+
+
+
+
+
+/* @import "tailwindcss";
+
+@theme { */
+  /* This allows us to use custom variables in Tailwind v4 if needed */
+  /* --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717; */
+  
+  /* System Brand Colors (matching our dashboard) */
+  /* --primary: #2563eb; 
+  --primary-foreground: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+/* Base Styles */
+/* @layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+} */
+
+/* Custom Component Classes for our Dashboard */
+/* .glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-gray-200 shadow-sm;
+}
+
+.input-field {
+  @apply w-full px-4 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 outline-none transition-all;
+}
+
+.btn-primary {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 active:scale-95 transition-all;
+} */
+
+
+
+
+
+
+
+
+
+
+/* @import "tailwindcss";
+
+:root {
+  --background: #ffffff;
   --foreground: #171717;
 }
 
@@ -23,4 +120,4 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
-}
+} */
